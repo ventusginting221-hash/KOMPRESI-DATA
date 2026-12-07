@@ -1,0 +1,2 @@
+# KOMPRESS menggunakan pustaka standar Python (tanpa dependensi pihak ketiga).
+# Python >= 3.10 dengan dukungan Tkinter bawaan.
